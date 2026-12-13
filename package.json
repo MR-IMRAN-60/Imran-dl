@@ -1,6 +1,6 @@
 {
   "name": "nexdl",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "NexDL \u2014 fast all-in-one media downloader by IMRAN. TikTok, Instagram, Facebook, YouTube, Pinterest, CapCut, Google Drive & direct MP4 in hd, low or mp3.",
   "main": "index.js",
   "types": "index.d.ts",
