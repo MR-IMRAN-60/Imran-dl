@@ -1,5 +1,5 @@
 {
-  "name": "nexdl",
+  "name": "@psycho.imran/nexdl",
   "version": "1.0.0",
   "description": "NexDL \u2014 fast all-in-one media downloader by IMRAN. TikTok, Instagram, Facebook, YouTube, Pinterest, CapCut, Google Drive & direct MP4 in hd, low or mp3.",
   "main": "index.js",
