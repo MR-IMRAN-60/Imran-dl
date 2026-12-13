@@ -1,11 +1,11 @@
 /**
- * imran-all-downloader
- * All in one media downloader by IMRAN
+ * nexdl
+ * NexDL — all in one media downloader by IMRAN
  * TikTok, Instagram, Facebook, YouTube, Pinterest, CapCut, Google Drive, direct MP4
  * Formats: hd | low | mp3
  */
 "use strict";
-const DEFAULT_BASE = "https://imran-all-downloader.vercel.app";
+const DEFAULT_BASE = "https://nexdl.vercel.app";
 let apiBase = process.env.IMRAN_DOWNLOADER_API || DEFAULT_BASE;
 
 function setApiBase(url) { apiBase = String(url || DEFAULT_BASE).replace(/\/+$/, ""); return apiBase; }
