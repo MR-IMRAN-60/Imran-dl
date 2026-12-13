@@ -6,8 +6,8 @@
 
 **TikTok · Instagram · Facebook · YouTube · Pinterest · CapCut · Google Drive · Direct MP4**
 
-[![npm version](https://img.shields.io/npm/v/nexdl.svg?style=flat-square&color=cb3837)](https://www.npmjs.com/package/nexdl)
-[![npm downloads](https://img.shields.io/npm/dm/nexdl.svg?style=flat-square&color=brightgreen)](https://www.npmjs.com/package/nexdl)
+[![npm version](https://img.shields.io/npm/v/nexdl.svg?style=flat-square&color=cb3837)](https://www.npmjs.com/package/@psycho.imran/nexdl)
+[![npm downloads](https://img.shields.io/npm/dm/@psycho.imran/nexdl.svg?style=flat-square&color=brightgreen)](https://www.npmjs.com/package/@psycho.imran/nexdl)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D18-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-orange.svg?style=flat-square)](#)
@@ -16,7 +16,7 @@
 
 ---
 
-## ✨ Why NexDL?
+## ✨ Why @psycho.imran/nexdl?
 
 | | |
 |---|---|
@@ -30,7 +30,7 @@
 ## 📦 Install
 
 ```bash
-npm install nexdl
+npm install @psycho.imran/nexdl
 ```
 
 > Requires Node.js 18 or newer.
@@ -38,7 +38,7 @@ npm install nexdl
 ## 🚀 Quick Start
 
 ```js
-const { alldl } = require("nexdl");
+const { alldl } = require("@psycho.imran/nexdl");
 
 // HD video (default)
 const res = await alldl("https://www.tiktok.com/@user/video/1234567890");
@@ -53,7 +53,7 @@ const mp3 = await alldl("https://www.facebook.com/share/r/xxxx", "mp3");
 ## 💾 Download to Disk
 
 ```js
-const { download } = require("nexdl");
+const { download } = require("@psycho.imran/nexdl");
 
 const r = await download(link, "./downloads", { format: "hd" });
 console.log(r.file, r.size); // ./downloads/My Video.mp4  5242880
@@ -62,7 +62,7 @@ console.log(r.file, r.size); // ./downloads/My Video.mp4  5242880
 ## 🧰 Full API
 
 ```js
-const dl = require("nexdl");
+const dl = require("@psycho.imran/nexdl");
 
 await dl.alldl(link, "hd" | "low" | "mp3"); // main downloader
 await dl.info(link);                        // metadata only
